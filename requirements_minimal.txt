@@ -1,0 +1,11 @@
+# Essential dependencies for HLS processing
+requests==2.31.0
+m3u8==3.5.0
+opencv-python==4.8.1.78
+nudenet==2.0.9
+loguru==0.7.2
+
+# Optional but recommended
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
